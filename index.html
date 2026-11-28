@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sameer Abbas | Data Analyst & Power BI Developer</title>
+<meta name="description" content="Portfolio of Sameer Abbas, a data analyst and Power BI developer in Dubai working with SQL, DAX, and Microsoft Fabric.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📊</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f7f9fb;
+    --surface: #ffffff;
+    --ink: #112a46;
+    --muted: #51657b;
+    --line: #d9e1e8;
+    --accent: #0f766e;
+    --head: "Bricolage Grotesque", "Segoe UI", Arial, sans-serif;
+    --body: "Public Sans", "Segoe UI", Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0e1a2b; --surface: #14233a; --ink: #e8eef5;
+      --muted: #9fb2c6; --line: #263a55; --accent: #4fd1c5;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: var(--body); font-size: 17px; line-height: 1.65;
+    padding: env(safe-area-inset-top, 0px) 20px env(safe-area-inset-bottom, 0px);
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 0 40px; }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+  header h1 {
+    font-family: var(--head); font-weight: 700; font-size: clamp(2.6rem, 8vw, 4.4rem);
+    line-height: 1.02; letter-spacing: -0.02em; margin: 0 0 12px;
+  }
+  .role { font-family: var(--head); font-weight: 500; font-size: 1.2rem; color: var(--accent); margin: 0 0 20px; }
+  .lede { font-size: 1.1rem; max-width: 62ch; margin: 0 0 24px; }
+  .bars { display: block; width: 100%; max-width: 360px; height: auto; margin: 8px 0 28px; }
+  .bars rect { fill: var(--accent); }
+  .bars .base { fill: var(--line); }
+  nav { display: flex; flex-wrap: wrap; gap: 8px 22px; font-weight: 500; }
+  nav a { color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--line); padding-bottom: 2px; }
+  nav a:hover { border-color: var(--accent); }
+
+  section { margin-top: 64px; }
+  h2 { font-family: var(--head); font-weight: 700; font-size: 1.7rem; letter-spacing: -0.01em; margin: 0 0 18px; }
+  ul.plain { padding-left: 1.2em; margin: 0; max-width: 66ch; }
+  ul.plain li { margin-bottom: 8px; }
+
+  dl.skills { margin: 0; border-top: 1px solid var(--line); }
+  dl.skills div { display: grid; grid-template-columns: 200px 1fr; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+  dl.skills dt { font-weight: 600; }
+  dl.skills dd { margin: 0; color: var(--muted); }
+
+  .project { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 6px; padding: 20px 22px; margin-bottom: 16px; }
+  .project h3 { font-family: var(--head); font-size: 1.25rem; margin: 0 0 6px; }
+  .project p { margin: 0 0 10px; color: var(--muted); }
+  .tools { font-size: 0.92rem; color: var(--ink); font-weight: 500; }
+  .note { color: var(--muted); font-size: 0.95rem; margin-top: 8px; }
+
+  .contact p { margin: 0 0 6px; }
+  footer { margin-top: 72px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.92rem; }
+
+  @media (max-width: 600px) {
+    body { font-size: 16px; }
+    main { padding-top: 36px; }
+    dl.skills div { grid-template-columns: 1fr; gap: 2px; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Sameer Abbas</h1>
+    <p class="role">Data Analyst, Power BI Developer, BI Engineering</p>
+    <p class="lede">I turn raw data into reliable models, clear insights, and reporting that supports better business decisions. Around 4 years across analytics and business intelligence, based in Dubai.</p>
+    <svg class="bars" viewBox="0 0 360 70" role="img" aria-label="Decorative bar chart">
+      <rect class="base" x="0" y="66" width="360" height="2"/>
+      <rect x="0" y="46" width="34" height="20"/><rect x="48" y="34" width="34" height="32"/>
+      <rect x="96" y="40" width="34" height="26"/><rect x="144" y="22" width="34" height="44"/>
+      <rect x="192" y="28" width="34" height="38"/><rect x="240" y="12" width="34" height="54"/>
+      <rect x="288" y="4" width="34" height="62"/>
+    </svg>
+    <nav aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About</h2>
+    <ul class="plain">
+      <li>Build interactive dashboards and reporting solutions in Power BI.</li>
+      <li>Skilled in data transformation, data modelling, DAX, SQL optimisation, and ETL workflows.</li>
+      <li>Migrated reports from Tableau, Qlik Sense, and SSRS to Power BI.</li>
+      <li>Worked with healthcare, retail, procurement, and project and productivity reporting data.</li>
+      <li>Interested in building scalable analytics solutions with Microsoft Fabric and modern data platforms.</li>
+    </ul>
+  </section>
+
+  <section id="skills">
+    <h2>Technical skills</h2>
+    <dl class="skills">
+      <div><dt>Business intelligence</dt><dd>Power BI, Tableau, Qlik Sense, SSRS</dd></div>
+      <div><dt>Data analysis</dt><dd>Excel, Power Query, DAX</dd></div>
+      <div><dt>Databases and SQL</dt><dd>SQL, T-SQL, PL/SQL, Snowflake, Oracle, MySQL, SQL Server</dd></div>
+      <div><dt>Data engineering and ETL</dt><dd>Microsoft Fabric, Azure Data Factory, Databricks</dd></div>
+      <div><dt>Programming</dt><dd>Python</dd></div>
+      <div><dt>Data modelling</dt><dd>Star schema, semantic models, relationships, row-level security</dd></div>
+      <div><dt>Reporting</dt><dd>KPI dashboards, operational and management reporting, paginated reports</dd></div>
+    </dl>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <article class="project">
+      <h3><a href="https://github.com/SameerAbbas087/SameerAbbas-Portfolio/tree/main/Food-Delivery-Marketplace-Analytics-Project">Food delivery marketplace analytics</a></h3>
+      <p>Analysis of a food delivery marketplace: orders, delivery performance, and the metrics that drive the business.</p>
+      <span class="tools">SQL, Power BI, Python</span>
+    </article>
+    <article class="project">
+      <h3><a href="https://github.com/SameerAbbas087/SameerAbbas-Portfolio/tree/main/Credit-Risk-Analysis-Project">Credit risk analysis</a></h3>
+      <p>Exploration of credit data to understand risk patterns and the factors linked to default.</p>
+      <span class="tools">SQL, Python, Power BI</span>
+    </article>
+    <p class="note">More projects, with write-ups and screenshots, are being added. Browse everything on <a href="https://github.com/SameerAbbas087/SameerAbbas-Portfolio">GitHub</a>.</p>
+  </section>
+
+  <section id="certifications">
+    <h2>Certifications</h2>
+    <ul class="plain">
+      <li>Microsoft Certified: Power BI Data Analyst Associate (PL-300)</li>
+      <li>Microsoft Certified: Fabric Analytics Engineer Associate (DP-600)</li>
+      <li>Databricks Certified Data Engineer Associate</li>
+    </ul>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>Open to connecting with data professionals and collaborating on analytics projects.</p>
+    <p>Email: <a href="mailto:abbassameer72@gmail.com">abbassameer72@gmail.com</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/sameer-abbas-6ba12b24a">Sameer Abbas</a></p>
+    <p>GitHub: <a href="https://github.com/SameerAbbas087">SameerAbbas087</a></p>
+    <p>Location: Dubai, United Arab Emirates</p>
+  </section>
+
+  <footer>© 2026 Sameer Abbas</footer>
+</main>
+</body>
+</html>
